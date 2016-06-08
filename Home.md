@@ -40,7 +40,7 @@ Copyright and Changes
 
   See GPL and LGPL for copyright conditions.
 
-  See [Release Notes](\ref ChangeLog) for release notes and changes.
+  See [Release Notes](\ref https://github.com/yingjerkao/uni10/releases) for release notes and changes.
 
 
 Installation
