@@ -1,1 +1,1 @@
-uni10 is maintained by @yingjerkao
+uni10 is maintained by [yingjerkao](https://github.com/yingjerkao)
